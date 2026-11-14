@@ -127,25 +127,7 @@
   <aside class="sidebar">
 
     <div>
-      <div class="section-label">Resume pool</div>
-      <div class="upload-zone" onclick="document.getElementById('zipInput').click()">
-        <i class="ti ti-upload"></i>
-        <div class="uz-title">Upload ZIP of resumes</div>
-        <div class="uz-sub">Click to browse or drag & drop</div>
-        <input type="file" id="zipInput" accept=".zip,.pdf" onchange="handleFileSelect(this)">
-      </div>
-      <div id="filePill" style="display:none" class="file-pill">
-        <i class="ti ti-file-zip"></i>
-        <span class="fp-name" id="fileName"></span>
-        <i class="ti ti-x fp-remove" onclick="clearFile()" title="Remove"></i>
-      </div>
-      <button class="btn btn-outline" style="margin-top:10px" onclick="uploadResumes()" id="uploadBtn">
-        <i class="ti ti-database-import"></i> Index resumes
-      </button>
-      <div class="status-msg" id="uploadStatus"></div>
-    </div>
-
-    <hr class="divider">
+     
 
     <div style="flex:1;display:flex;flex-direction:column;gap:8px">
       <div class="section-label">Job description</div>
